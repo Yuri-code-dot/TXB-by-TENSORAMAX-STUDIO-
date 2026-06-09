@@ -1,45 +1,71 @@
-# TXB
+TXB™
 
-Official AI Assistant developed by TensoraMax Studio.
+Official AI Assistant developed by TensoraMax Studio™.
 
-## Overview
+Overview
 
-TXB is an experimental AI assistant project created by Baki Sora under TensoraMax Studio.
+TXB™ is an experimental artificial intelligence assistant created by Baki Sora under TensoraMax Studio™.
 
-The goal of TXB is to explore artificial intelligence, conversational systems, memory architecture, automation, and future AI-powered applications.
+The project began as a simple dataset-driven chatbot and evolved into a large language model powered assistant through integration with the Groq API and modern open-weight AI models.
 
-TXB began as a simple dataset-based chatbot and has evolved into a real AI assistant connected to modern large language models through the Groq API.
+TXB™ serves as the foundation for future AI research and development within the TensoraMax Studio™ ecosystem. The project is designed to explore conversational intelligence, memory systems, automation, knowledge management, and intelligent agent architectures.
 
-This repository represents the first public release of TXB and serves as the foundation for future development.
+This repository represents the first public release of TXB™ and documents its ongoing development journey.
 
 ---
 
-## Features
+Mission
 
-### Current Features
+The mission of TXB™ is simple:
+
+Build. Learn. Experiment.
+
+TXB™ aims to assist users with learning, problem-solving, software development, creative projects, and future AI-powered workflows while serving as a research platform for TensoraMax Studio™.
+
+---
+
+Current Features
+
+Core Features
 
 - Interactive command-line chat interface
 - Groq API integration
-- Llama 3.3 70B support
-- Custom system prompt
+- Llama 3.3 70B Versatile support
+- Custom system prompts
 - Dataset-based knowledge files
 - Lightweight Python implementation
 - Open-source development
 
+Current Capabilities
+
+- Conversational responses
+- Custom personality configuration
+- Project-specific identity
+- AI-assisted interaction
+- Extensible architecture for future upgrades
+
 ---
 
-## Technology Stack
+Technology Stack
+
+Programming Language
 
 - Python
+
+AI Infrastructure
+
 - Groq API
 - Llama 3.3 70B Versatile
+
+Development Tools
+
 - GitHub
+- Google Colab
 
 ---
 
-## Repository Structure
+Repository Structure
 
-```text
 TXB/
 ├── txb.py
 ├── txb_dataset.txt
@@ -47,154 +73,229 @@ TXB/
 ├── README.md
 ├── LICENSE
 └── .gitignore
-```
 
 ---
 
-## Installation
+Project History
 
-Clone the repository:
+TXB Prototype
 
-```bash
-git clone https://github.com/Yuri-code-dot/TXB-by-TENSORAMAX-STUDIO-.git
-```
-
-Enter the project directory:
-
-```bash
-cd TXB-by-TENSORAMAX-STUDIO-
-```
-
-Install dependencies:
-
-```bash
-pip install groq
-```
-
----
-
-## Configuration
-
-Add your Groq API key:
-
-```python
-GROQ_API_KEY = "YOUR_API_KEY"
-```
-
-Never upload your real API key to GitHub.
-
----
-
-## Running TXB
-
-Start the assistant:
-
-```bash
-python txb.py
-```
+The earliest version of TXB™ relied entirely on manually created datasets.
 
 Example:
 
-```text
-You: Who are you?
+User:
+What is Python?
 
-TXB: I am TXB, the official AI assistant of TensoraMax Studio.
-```
+TXB:
+Python is a beginner-friendly programming language used for software development, automation, web applications, and artificial intelligence.
 
-To exit:
-
-```text
-exit
-```
+This approach provided the initial foundation for understanding chatbot architecture and dataset design.
 
 ---
 
-## Development Roadmap
+TXB v0.1
 
-### Version 0.1
-Completed
+TXB™ was successfully connected to a real large language model through the Groq API.
 
-- Initial project release
-- Groq integration
-- Custom system prompt
-- Dataset support
+Major achievements:
+
+- First AI integration
+- Custom personality system
+- Groq API connection
+- Llama 3.3 model support
 - GitHub repository launch
+- Public documentation release
 
-### Version 0.2
-In Development
+TXB™ officially transitioned from a simple dataset chatbot into an AI-powered assistant.
+
+---
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/Yuri-code-dot/TXB-by-TENSORAMAX-STUDIO-.git
+
+Enter the project directory:
+
+cd TXB-by-TENSORAMAX-STUDIO-
+
+Install required dependencies:
+
+pip install groq
+
+---
+
+Configuration
+
+Before running TXB™, configure your Groq API key.
+
+Example:
+
+GROQ_API_KEY = "YOUR_API_KEY"
+
+Important:
+
+Never upload your real API keys to GitHub.
+
+For future versions, environment variables will be used instead of hardcoded credentials.
+
+---
+
+Running TXB
+
+Start TXB™:
+
+python txb.py
+
+Example:
+
+You: Who are you?
+
+TXB: I am TXB™, the official AI assistant developed by TensoraMax Studio™.
+
+Exit the application:
+
+exit
+
+---
+
+Development Roadmap
+
+Phase 1 — Foundation
+
+Status: Completed
+
+- Dataset architecture
+- Initial chatbot prototype
+- Groq API integration
+- LLM connectivity
+- GitHub repository launch
+- Documentation
+
+---
+
+Phase 2 — Intelligence Upgrade
+
+Status: In Progress
+
+Planned Features:
 
 - Conversation history
 - Session memory
 - Improved prompting
-- Better response handling
-
-### Version 0.3
-
-- Local knowledge base
-- File reading capabilities
-- User profiles
-- Persistent memory system
-
-### Version 0.4
-
-- Web search integration
-- Document analysis
-- Multi-source information retrieval
-- Knowledge management tools
-
-### Version 0.5
-
-- Voice input
-- Voice output
-- Speech-to-text support
-- Text-to-speech support
-
-### Version 1.0
-
-- Full desktop application
-- Advanced memory architecture
-- Plugin support
-- Multi-agent workflows
-- Production-ready release
+- Better response quality
+- Modular architecture
+- Enhanced configuration system
 
 ---
 
-## Long-Term Vision
+Phase 3 — Knowledge Systems
 
-TXB is intended to become the flagship AI project of TensoraMax Studio.
+Planned Features:
 
-Future research areas include:
+- Persistent memory
+- Knowledge base management
+- User profiles
+- File-based memory storage
+- Searchable information retrieval
 
-- Artificial Intelligence
-- Machine Learning
-- Automation Systems
-- Agent Architectures
-- Creative Tools
+---
+
+Phase 4 — TensoraMax Studio™ Integration
+
+Planned Features:
+
+- Website integration
+- Project ecosystem connectivity
+- Studio-wide knowledge sharing
+- Unified branding
+- Centralized management tools
+
+---
+
+Phase 5 — Advanced AI Systems
+
+Planned Features:
+
+- Agent architecture
+- Long-term memory
+- Task automation
+- Multi-agent collaboration
+- Workflow management
+
+---
+
+Phase 6 — TXB™ 1.0
+
+Planned Features:
+
+- Stable public release
+- Desktop application
+- Advanced memory architecture
+- Plugin system
+- Production-ready deployment
+- Complete TensoraMax Studio™ ecosystem integration
+
+---
+
+Long-Term Vision
+
+TXB™ is intended to become the central artificial intelligence platform within TensoraMax Studio™.
+
+Future development may include:
+
+- Artificial Intelligence Research
+- Machine Learning Systems
+- Automation Tools
+- Creative Assistance
 - Educational Technology
+- Software Development Support
 - Game Development Integration
 - Studio Productivity Systems
+- Intelligent Agent Frameworks
+
+The long-term objective is to create a scalable AI ecosystem capable of supporting future TensoraMax Studio™ projects and technologies.
 
 ---
 
-## About TensoraMax Studio
+Milestones
 
-TensoraMax Studio is an independent technology and creative studio focused on building software, AI systems, tools, and experimental projects.
+June 2026
 
-TXB is the first public AI project released under the TensoraMax Studio banner.
+- TXB™ concept established
+- Initial dataset created
+- First working chatbot prototype
+- Groq API successfully integrated
+- Llama 3.3 connected
+- Public GitHub repository launched
+- First official documentation published
 
 ---
 
-## Author
+About TensoraMax Studio™
+
+TensoraMax Studio™ is an independent technology and creative development initiative focused on building software, artificial intelligence systems, tools, and experimental technologies.
+
+TXB™ represents the first public AI project released under the TensoraMax Studio™ banner.
+
+---
+
+Author
 
 Baki Sora
 
-Founder, TensoraMax Studio
+Founder of TensoraMax Studio™
 
 ---
 
-## License
+License
 
-This project is released under the MIT License.
+This project is licensed under the MIT License.
 
-See the LICENSE file for details.# TXB-by-TENSORAMAX-STUDIO-
-Official AI Assistant developed by TensoraMax Studio.
+See the LICENSE file for additional information.
+
+---
+
+© 2026 TensoraMax Studio™. All Rights Reserved.
